@@ -1,0 +1,20 @@
+{
+  "name": "azorionbot-v14",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "scripts": {
+    "commands": "node src/utils/createCommands.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.98",
+    "canvas": "^3.2.3",
+    "discord-html-transcripts": "^3.2.0",
+    "discord.js": "^14.26.3"
+  }
+}
